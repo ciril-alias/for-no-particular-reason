@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430">
+<rect width="700" height="430" rx="24" fill="#fde5d5"/>
+<path d="M0 120C120 50 170 210 290 135S500 60 700 135" fill="none" stroke="#ef9eaf" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 20"/>
+<circle cx="120" cy="120" r="12" fill="#ef8ea4"/><circle cx="360" cy="125" r="12" fill="#b9a5d8"/><circle cx="590" cy="120" r="12" fill="#a8cda8"/>
+<path d="M120 150l-20 40h40Z" fill="#ef8ea4"/><path d="M360 155l-20 40h40Z" fill="#b9a5d8"/><path d="M590 150l-20 40h40Z" fill="#a8cda8"/>
+<text x="42" y="350" font-family="Georgia" font-size="38" fill="#30283a">somewhere new</text>
+<text x="44" y="385" font-family="Arial" font-size="16" fill="#756b78">big plans • small steps • good company</text>
+</svg>

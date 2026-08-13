@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430">
+<rect width="700" height="430" rx="24" fill="#fff0c8"/>
+<ellipse cx="350" cy="290" rx="190" ry="55" fill="#e69b75"/>
+<ellipse cx="350" cy="270" rx="170" ry="48" fill="#fff8f1"/>
+<circle cx="285" cy="260" r="27" fill="#ef9eaf"/><circle cx="350" cy="245" r="27" fill="#a8cda8"/><circle cx="415" cy="260" r="27" fill="#a8c6e6"/>
+<path d="M290 165c-30-65 35-70 8-115M350 165c-22-70 42-74 18-120M410 165c-5-62 52-66 24-113" fill="none" stroke="#d99b78" stroke-width="8" stroke-linecap="round"/>
+<text x="42" y="70" font-family="Georgia" font-size="38" fill="#30283a">made with chaos ♡</text>
+</svg>

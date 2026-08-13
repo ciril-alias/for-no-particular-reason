@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560">
+<rect width="500" height="560" rx="8" fill="#fffdf9"/>
+<rect x="35" y="35" width="430" height="405" fill="#f4cbd4"/>
+<circle cx="130" cy="150" r="55" fill="#f2a0b2"/>
+<path d="M70 365c85-125 185-135 280-40 35 35 58 58 80 75H70Z" fill="#9dbbdc"/>
+<path d="M180 325c35-65 80-85 130-55 30 18 55 50 76 96H180Z" fill="#f3c36d"/>
+<text x="42" y="500" font-family="Georgia" font-size="30" fill="#30283a">somewhere in the good days</text>
+</svg>

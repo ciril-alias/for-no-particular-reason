@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430">
+<rect width="700" height="430" rx="24" fill="#e6f0f8"/>
+<circle cx="540" cy="105" r="70" fill="#f3d16d"/>
+<path d="M0 300Q140 190 280 290T700 230V430H0Z" fill="#a7c9b0"/>
+<path d="M0 350Q190 240 350 340T700 280V430H0Z" fill="#8fb4d8"/>
+<path d="M125 330l85-145 80 145Zm120 0 90-190 110 190Z" fill="#fff8f1"/>
+<text x="40" y="70" font-family="Georgia" font-size="36" fill="#30283a">next stop?</text>
+</svg>

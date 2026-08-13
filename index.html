@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f1">
+  <title>For No Particular Reason.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="loading" id="loading">
+    <div class="load-head"><span>MAKING SOMETHING UNNECESSARY</span><span id="loadNumber">000</span></div>
+    <div class="load-track"><i id="loadBar"></i></div>
+  </div>
+
+  <audio id="backgroundAudio" preload="auto" loop>
+    <source src="assets/audio/background.mp3" type="audio/mpeg">
+  </audio>
+
+  <aside class="sidebar">
+    <a class="logo" href="#home">N/P.R.<span>♡</span></a>
+    <nav>
+      <a class="active" href="#home"><b>⌂</b><span>Home</span></a>
+      <a href="#moments"><b>♡</b><span>Moments</span></a>
+      <a href="#places"><b>⌖</b><span>Places</span></a>
+      <a href="#kitchen"><b>♧</b><span>Kitchen</span></a>
+      <a href="#playground"><b>☆</b><span>Playground</span></a>
+      <a href="#thoughts"><b>☏</b><span>Thoughts</span></a>
+      <a href="#end"><b>✦</b><span>The End</span></a>
+    </nav>
+
+    <div class="mini-player">
+      <span class="music-note">♫</span>
+      <small>NOW PLAYING</small>
+      <p>something soft<br>for a soft day ♡</p>
+      <div class="progress"><i></i></div>
+      <div class="player-buttons"><span>‹</span><button id="musicButton" aria-label="Play or pause">▶</button><span>›</span></div>
+    </div>
+  </aside>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="blob blob-pink"></div>
+      <div class="blob blob-blue"></div>
+      <div class="sun">☀</div>
+      <div class="doodle doodle-star">✦</div>
+      <div class="doodle doodle-spark">✧</div>
+      <img class="hero-stickers" src="assets/images/stickers/doodles.svg" alt="decorative doodles">
+      <div class="taped-note">hi, you! <span>♡</span></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">FOR NO PARTICULAR REASON <span>♥</span></p>
+        <h1>Anyway<span>.</span></h1>
+        <p class="hero-sub">A small place for all the little things that are easy to overlook.</p>
+        <div class="hero-pill">nothing dramatic. just a little appreciation. <b>☼</b></div>
+
+        <div class="hero-message">
+          <span class="quote-mark">“</span>
+          <p><strong>Some people are worth the extra effort.</strong><br>
+          <em>Mostly because they make the effort feel easy.</em></p>
+          <span class="tiny-heart">♥</span>
+        </div>
+      </div>
+
+      <div class="scroll-cue">SCROLL A LITTLE <i></i></div>
+    </section>
+
+    <section class="cards-section" id="moments">
+      <div class="section-intro">
+        <p class="eyebrow">THE IMPORTANTLY UNIMPORTANT PART</p>
+        <h2>Things that somehow<br>make a day better.</h2>
+        <p class="intro-copy">Not huge life-changing moments. The smaller ones. The ones that make you smile before you even realize you're smiling.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card pink-card">
+          <div class="card-icon">♡</div>
+          <h3>Moments</h3>
+          <p>Little conversations, random jokes and the kind of nonsense that somehow becomes memorable.</p>
+          <button class="card-action" data-target="#moments-detail">see the little things <span>↓</span></button>
+          <div class="mini-art polaroid">
+            <button class="asset-image-button" type="button" data-image="assets/images/moments/polaroid-1.svg" data-caption="Somewhere in the good days">
+              <img src="assets/images/moments/polaroid-1.svg" alt="A colorful little illustration">
+            </button>
+          </div>
+        </article>
+
+        <article class="feature-card peach-card">
+          <div class="card-icon">⌖</div>
+          <h3>Places</h3>
+          <p>Travelling, getting lost somewhere new and casually planning five trips that may or may not happen.</p>
+          <button class="card-action" data-target="#places">find somewhere <span>↓</span></button>
+          <div class="signpost">
+            <button class="asset-image-button" type="button" data-image="assets/images/places/travel-card-1.svg" data-caption="Next stop?">
+              <img src="assets/images/places/travel-card-1.svg" alt="A little travel illustration">
+            </button>
+          </div>
+        </article>
+
+        <article class="feature-card yellow-card">
+          <div class="card-icon">♧</div>
+          <h3>Kitchen</h3>
+          <p>Cooking, trying things, changing the recipe halfway through and calling the result an experiment.</p>
+          <button class="card-action" data-target="#kitchen">serve something <span>↓</span></button>
+          <div class="bowl-art">
+            <button class="asset-image-button" type="button" data-image="assets/images/kitchen/cooking-card.svg" data-caption="Made with chaos ♡">
+              <img src="assets/images/kitchen/cooking-card.svg" alt="A playful cooking illustration">
+            </button>
+          </div>
+        </article>
+
+        <article class="feature-card green-card">
+          <div class="card-icon">☆</div>
+          <h3>Playground</h3>
+          <p>A corner for random ideas, stupid jokes, tiny challenges and things that have no useful purpose.</p>
+          <button class="card-action" data-target="#playground">go play <span>↓</span></button>
+          <div class="planet">◉</div>
+        </article>
+      </div>
+
+      <div class="moments-detail" id="moments-detail">
+        <div class="detail-copy">
+          <p class="eyebrow">THE THINGS I NOTICE</p>
+          <h3>It's usually the<br><em>small stuff.</em></h3>
+          <p>Like how a normal conversation can turn into a comedy show. Or how a random topic somehow becomes a discussion about the past, the future and everything in between.</p>
+        </div>
+        <div class="detail-notes">
+          <span>laughing at nothing</span>
+          <span>stories that go everywhere</span>
+          <span>future plans at random hours</span>
+          <span>actually listening</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="places">
+      <div class="section-heading-wide">
+        <p class="eyebrow">SOMEWHERE, EVENTUALLY</p>
+        <h2>Places worth<br>talking about.</h2>
+      </div>
+
+      <div class="travel-grid">
+        <button class="travel-card" data-image="assets/images/places/travel-card-1.svg" data-caption="Somewhere with a view.">
+          <img src="assets/images/places/travel-card-1.svg" alt="Mountain travel illustration">
+          <span>01 / SOMEWHERE NEW</span>
+        </button>
+        <button class="travel-card" data-image="assets/images/places/travel-card-2.svg" data-caption="Big plans, small steps.">
+          <img src="assets/images/places/travel-card-2.svg" alt="Travel route illustration">
+          <span>02 / MAYBE NEXT</span>
+        </button>
+        <div class="travel-note">
+          <span>TRAVEL RULE #01</span>
+          <p>Take the scenic route when you can.</p>
+          <small>And if there's good food at the end of it, even better.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section kitchen-section" id="kitchen">
+      <div class="kitchen-copy">
+        <p class="eyebrow">KITCHEN LOG</p>
+        <h2>A little chaos<br>tastes better.</h2>
+        <p>There is something nice about making something with your own hands. Even if the recipe gets ignored halfway through.</p>
+        <div class="recipe-lines">
+          <div><b>01</b> a little curiosity</div>
+          <div><b>02</b> something worth trying</div>
+          <div><b>03</b> zero fear of improvising</div>
+          <div><b>04</b> share it while it's warm</div>
+        </div>
+      </div>
+      <button class="kitchen-image" data-image="assets/images/kitchen/recipe-doodle.svg" data-caption="A recipe for a good day.">
+        <img src="assets/images/kitchen/recipe-doodle.svg" alt="Recipe doodle">
+      </button>
+    </section>
+
+    <section class="content-section little-section">
+      <div class="panel large-panel">
+        <div class="panel-title"><h3>Somehow, the little things add up.</h3><span>⌁</span></div>
+        <div class="little-grid">
+          <div><i class="bubble mint">☺</i><p><strong>Laughing at the most unnecessary things.</strong><small>Still funny, always.</small></p></div>
+          <div><i class="bubble pink">☏</i><p><strong>Conversations that start normal and go everywhere.</strong><small>The best kind.</small></p></div>
+          <div><i class="bubble yellow">✦</i><p><strong>Talking about tomorrow like it's already part of today.</strong><small>Big dreams, little plans.</small></p></div>
+          <div><i class="bubble purple">♡</i><p><strong>Actually listening. Remembering the smallest details.</strong><small>Means more than it looks.</small></p></div>
+        </div>
+      </div>
+
+      <div class="panel reasons-panel">
+        <div class="panel-title"><h3>Reasons? Maybe.</h3><span>♡</span></div>
+        <ul>
+          <li>You make normal days feel a little less normal.</li>
+          <li>You're weird in the best way possible.</li>
+          <li>You care more than you usually admit.</li>
+          <li>You somehow keep conversations alive.</li>
+          <li>You make being yourself look easy.</li>
+        </ul>
+        <div class="tiny-note">There are probably more reasons.<br>But we're keeping this subtle. :)</div>
+      </div>
+
+      <div class="panel quiet-panel">
+        <div class="panel-title"><h3>Quiet corner</h3><button id="readLines">Read between the lines ↗</button></div>
+        <div class="paper-note" id="quietNote">
+          <p>The interesting part is usually the person who actually pays attention.</p>
+          <span>✦</span>
+          <img class="quiet-doodle" src="assets/images/stickers/doodles.svg" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section lower-section">
+      <div class="panel playlist-panel">
+        <div class="panel-title"><h3>Today's playlist for you ♫</h3><span>something soft</span></div>
+        <div class="songs">
+          <button><div class="song-art art-one">◐</div><strong>golden hour</strong><small>something warm</small></button>
+          <button><div class="song-art art-two">✦</div><strong>dreamers</strong><small>somewhere new</small></button>
+          <button><div class="song-art art-three">○</div><strong>a little bit</strong><small>of everything</small></button>
+          <button><div class="song-art art-four">☾</div><strong>we'll be okay</strong><small>probably :)</small></button>
+        </div>
+      </div>
+
+      <div class="panel thought-panel" id="thoughts">
+        <div class="panel-title"><h3>Drop a thought ✎</h3><span>it stays here</span></div>
+        <textarea id="thoughtInput" placeholder="Write something. Anything.
+A thought, a secret, a silly idea..."></textarea>
+        <button class="save-button" id="saveThought">Save thought ♡</button>
+        <p class="saved-message" id="savedMessage"></p>
+      </div>
+
+      <div class="panel reminder-panel">
+        <div class="panel-title"><h3>One last thing... ✿</h3></div>
+        <p>If you've made it this far,<br>thank you for being curious.</p>
+        <p>And if you smiled at least once,<br>then this whole unnecessary website worked.</p>
+        <strong>Keep being you. Seriously.</strong>
+        <div class="bear">ʕ•ᴥ•ʔ<br><span>♡</span></div>
+      </div>
+    </section>
+
+    <section class="play-section" id="playground">
+      <div class="play-copy">
+        <p class="eyebrow">NO PARTICULAR OBJECTIVE</p>
+        <h2>There isn't really<br>a point.</h2>
+        <p>Which is exactly why you should play with it.</p>
+      </div>
+      <div class="playground">
+        <span class="drag-label">DRAG ME</span>
+        <div class="drag-shape shape-one"></div>
+        <div class="drag-shape shape-two"></div>
+        <div class="drag-shape shape-three"></div>
+        <div class="drag-dot"></div>
+      </div>
+    </section>
+
+    <section class="end-section" id="end">
+      <div class="end-decoration">✦</div>
+      <div class="end-content">
+        <p class="eyebrow">ONE LAST THING <span>♥</span></p>
+        <h2>Some people<br>just make life<br>a little nicer.</h2>
+        <p class="end-copy">Not in some dramatic, movie-ending kind of way.<br>
+          Just enough to make a normal day feel slightly less normal.</p>
+        <div class="end-divider"></div>
+        <p class="end-main">And honestly, that feels like a pretty good reason.</p>
+        <p class="end-small">No grand explanation. You probably already know.</p>
+        <button class="restart" id="restart">Start over <span>↻</span></button>
+      </div>
+      <div class="sticky">P.S.<br><br>You're gonna<br>do great things. ♡</div>
+    </section>
+  </main>
+
+  <div class="asset-modal" id="assetModal" aria-hidden="true">
+    <div class="asset-modal-backdrop"></div>
+    <div class="asset-modal-card">
+      <button class="asset-modal-close" id="assetModalClose" type="button">×</button>
+      <img id="assetModalImage" src="" alt="">
+      <p id="assetModalCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
